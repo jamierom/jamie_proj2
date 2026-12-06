@@ -16,10 +16,10 @@ try {
         document.documentElement.dataset.bsTheme = "light";
     }
 } catch {
-    // The features still work for the current page if storage is unavailable.
+    // the features still work for the current page if storage is unavailable.
 }
 
-// Apply the theme to Bootstrap and keep the toggle label in sync.
+// apply the theme to Bootstrap and keep the toggle label in sync.
 function updateTheme(theme) {
     const isDark = theme === "dark";
     document.documentElement.dataset.bsTheme = theme;
@@ -27,23 +27,23 @@ function updateTheme(theme) {
     themeButton.setAttribute("aria-pressed", String(isDark));
 }
 
-// Switch between the two colour modes and remember the choice.
+// switch between the two colour modes and remember the choice.
 function toggleTheme() {
     const theme = document.documentElement.dataset.bsTheme === "dark" ? "light" : "dark";
     updateTheme(theme);
     remember("fang-theme", theme);
 }
 
-// Save a preference when the browser allows local storage.
+// save a preference when the browser allows local storage.
 function remember(key, value) {
     try {
         localStorage.setItem(key, value);
     } catch {
-        // The current page already reflects the change.
+        // current page already reflects the change.
     }
 }
 
-// Render the course-authored story data into the hub’s Bootstrap grid.
+// render the course-authored story data into the hub’s bootstrap grid.
 function renderCards() {
     cardList.innerHTML = stories.map(story => {
         const isSaved = savedIds.has(story.id);
@@ -68,7 +68,7 @@ function renderCards() {
     }).join("");
 }
 
-// Handle all Save buttons through one listener and keep focus on the clicked button.
+// handle all save buttons through 1 listener and keep focus on the clicked button.
 function toggleSaved(event) {
     const button = event.target.closest("button[data-save]");
     if (!button) return;
@@ -91,7 +91,7 @@ function toggleSaved(event) {
     remember("fang-saved", JSON.stringify([...savedIds]));
 }
 
-// Fill the detail page using the story named in the URL, or the cover story.
+// fill the detail page using the story named in the URL, or the cover story.
 function renderStory() {
     const id = new URLSearchParams(window.location.search).get("story");
     const story = stories.find(item => item.id === id) || stories.find(item => item.id === "evan");
@@ -114,7 +114,7 @@ function renderStory() {
         <dt>Coverage</dt><dd>${story.date}</dd>`;
 }
 
-// Reveal or collapse the additional article paragraph.
+// reveal or collapse the additional article paragraph.
 function toggleReadMore() {
     const extra = document.querySelector("#extended-story");
     const isOpening = extra.hidden;
@@ -123,14 +123,14 @@ function toggleReadMore() {
     readMoreButton.setAttribute("aria-expanded", String(isOpening));
 }
 
-// Show how many of the message’s characters have been used.
+// show how many of the message’s characters have been used.
 function updateMessageCount() {
     const message = document.querySelector("#message");
     document.querySelector("#message-count").textContent =
         `${message.value.length} / ${message.maxLength} characters`;
 }
 
-// Confirm a valid demo submission without sending or storing form data.
+// confirm a valid demo submission without sending or storing form data.
 function confirmContact(event) {
     event.preventDefault();
     contactForm.reset();
