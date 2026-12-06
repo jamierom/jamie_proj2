@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | The Daily Fang</title>
+    <link rel="icon" href="images/favicon.png">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/main.js"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header>
+        <nav class="navbar lg:navbar-expand site-nav" aria-label="Main navigation">
+            <div class="container">
+                <a class="navbar-brand masthead" href="index.html">THE DAILY FANG</a>
+                <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                    data-bs-target="#site-menu" aria-controls="site-menu" aria-label="Open navigation">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+                <dialog class="drawer drawer-end" id="site-menu" aria-labelledby="menu-title">
+                    <div class="drawer-header">
+                        <p class="drawer-title" id="menu-title">Menu</p>
+                        <button class="btn-close" type="button" data-bs-dismiss="drawer" aria-label="Close navigation"></button>
+                    </div>
+                    <div class="drawer-body d-flex flex-wrap align-items-center gap-5">
+                        <ul class="nav navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="detail.html">Featured Article</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html" aria-current="page">Contact</a></li>
+                        </ul>
+                        <div class="d-flex flex-wrap align-items-center gap-4">
+                            <button id="theme-button" type="button" class="btn-outline theme-secondary" aria-pressed="true">Dark mode: On</button>
+                            <span class="saved-badge" role="status">Saved: <span id="saved-count">0</span></span>
+                        </div>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+    </header>
+    <main class="container py-10" id="main-content">
+        <div class="row g-5">
+            <div class="col-12 lg:col-4">
+                <p class="eyebrow">The Daily Fang</p>
+                <h1>Contact</h1>
+                <p class="lead">Suggest a story, flag a correction, or share feedback.</p>
+                <p id="form-note">This course demo validates your message in the browser. Messages stay on this page and are never sent.</p>
+            </div>
+            <div class="col-12 lg:col-8">
+                <form class="panel" id="contact-form" aria-describedby="form-note">
+                    <div class="row g-5">
+                        <div class="col-12 md:col-6">
+                            <label class="form-label" for="first-name">First name</label>
+                            <input class="form-control" type="text" id="first-name" autocomplete="given-name" required>
+                        </div>
+                        <div class="col-12 md:col-6">
+                            <label class="form-label" for="last-name">Last name</label>
+                            <input class="form-control" type="text" id="last-name" autocomplete="family-name" required>
+                        </div>
+                        <div class="col-12 md:col-6">
+                            <label class="form-label" for="email">Email</label>
+                            <input class="form-control" type="email" id="email" autocomplete="email" required>
+                        </div>
+                        <div class="col-12 md:col-6">
+                            <label class="form-label" for="topic">Topic</label>
+                            <select class="form-select" id="topic" required>
+                                <option value="">Choose a topic</option>
+                                <option>Story suggestion</option>
+                                <option>Correction</option>
+                                <option>General feedback</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label" for="message">Message</label>
+                            <textarea class="form-control" id="message" rows="6" maxlength="500" aria-describedby="message-limit message-count" required></textarea>
+                            <p id="message-limit" class="visually-hidden">Maximum 500 characters.</p>
+                            <p id="message-count" class="small mt-2 mb-0">0 / 500 characters</p>
+                        </div>
+                        <div class="col-12">
+                            <div class="form-check">
+                                <input class="form-check-input" id="consent" type="checkbox" required>
+                                <label class="form-check-label" for="consent">I agree to enter this information in the course demo.</label>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <button class="btn-solid theme-primary fang-button" type="submit">Send</button>
+                            <p id="form-status" class="mt-4 mb-0" role="status"></p>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <p>© 2026 The Daily Fang · Unofficial ENHYPEN fan magazine · CCT360 Project 2</p>
+        <nav aria-label="Footer navigation">
+            <a href="contact.html">Contact</a>
+            <a href="https://weverse.io/enhypen">ENHYPEN on Weverse</a>
+        </nav>
+    </footer>
+</body>
+</html>
