@@ -162,7 +162,7 @@ a { color: var(--fang-accent); }
 
 #extended-story { margin-bottom: 1rem; }
 
-/* The sidebar links use custom Grid without Bootstrap layout classes. */
+/* sidebar links use custom grid without bootstrap layout classes. */
 .related-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -176,7 +176,7 @@ a { color: var(--fang-accent); }
     text-align: center;
 }
 
-/* The shared footer uses custom Flexbox without Bootstrap layout classes. */
+/* shared footer uses custom flexbox without bootstrap layout classes added. */
 .site-footer, .site-footer nav {
     display: flex;
     flex-wrap: wrap;
