@@ -84,7 +84,7 @@ const stories = [
         id: "vampire-lore",
         title: "A First Look at the Vampire Lore",
         category: "Concept",
-        description: "The Motif: From cursed knights and secret academy students in DARK MOON: The Blood Altar to hunted fugitives on THE SIN: VANISH and THE SIN: BLISS, ENHYPEN’s lore traces a centuries-spanning saga of fate, sacrifice, and defying taboo for love.",
+        description: "ENHYPEN’s lore traces a centuries-spanning saga of fate, sacrifice, and defying taboo for love.",
         image: "hero.jpeg",
         alt: "ENHYPEN in a group promotional photograph",
         subject: "ENHYPEN",
