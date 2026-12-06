@@ -1,1 +1,72 @@
-
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ENHYPEN Fan Magazine | The Daily Fang</title>
+    <link rel="icon" href="images/favicon.png">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/main.js"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header>
+        <nav class="navbar lg:navbar-expand site-nav" aria-label="Main navigation">
+            <div class="container">
+                <a class="navbar-brand masthead" href="index.html">THE DAILY FANG</a>
+                <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                    data-bs-target="#site-menu" aria-controls="site-menu" aria-label="Open navigation">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+                <dialog class="drawer drawer-end" id="site-menu" aria-labelledby="menu-title">
+                    <div class="drawer-header">
+                        <p class="drawer-title" id="menu-title">Menu</p>
+                        <button class="btn-close" type="button" data-bs-dismiss="drawer" aria-label="Close navigation"></button>
+                    </div>
+                    <div class="drawer-body d-flex flex-wrap align-items-center gap-5">
+                        <ul class="nav navbar-nav">
+                    <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="detail.html">Featured Article</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                        <div class="d-flex flex-wrap align-items-center gap-4">
+                            <button id="theme-button" type="button" class="btn-outline theme-secondary" aria-pressed="true">Dark mode: On</button>
+                            <span class="saved-badge" role="status">Saved: <span id="saved-count">0</span></span>
+                        </div>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+    </header>
+    <main class="container py-10" id="main-content">
+        <section class="hero mb-10" aria-labelledby="home-title">
+            <div class="row g-0">
+                <div class="col-12 lg:col-6 hero-copy">
+                    <p class="eyebrow">ENHYPEN fan magazine</p>
+                    <h1 id="home-title">The News<br>After Dark</h1>
+                    <p class="lead">Explore ENHYPEN’s music, performances and vampire lore. Save the stories you want to revisit.</p>
+                    <a class="btn-solid theme-primary fang-button" href="detail.html">Read the EVAN feature</a>
+                </div>
+                <div class="col-12 lg:col-6">
+                    <img class="hero-photo" src="images/hero.webp" alt="ENHYPEN members posing together for a group photo" fetchpriority="high">
+                </div>
+            </div>
+        </section>
+        <section id="feed" aria-labelledby="feed-title">
+            <h2 id="feed-title" class="mb-5">Latest stories</h2>
+            <noscript><p>Enable JavaScript to browse and save stories.</p></noscript>
+            <div id="story-cards" class="row g-5"></div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>© 2026 The Daily Fang · Unofficial ENHYPEN fan magazine · CCT360 Project 2</p>
+        <nav aria-label="Footer navigation">
+            <a href="contact.html">Contact</a>
+            <a href="https://weverse.io/enhypen">ENHYPEN on Weverse</a>
+        </nav>
+    </footer>
+</body>
+</html>
