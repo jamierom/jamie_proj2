@@ -1,1 +1,198 @@
+:root {
+    --fang-ink: light-dark(#241820, #fff3f3);
+    --fang-bg: light-dark(#fff9f6, #141214);
+    --fang-panel: light-dark(#fff, #251c23);
+    --fang-border: light-dark(#d9bcc5, #634551);
+    --fang-accent: light-dark(#7b263b, #f0a8b7);
+    --fang-red: #882e46;
+    --fang-red-hover: #a03954;
+    --fang-focus: light-dark(#81253e, #ffc2d2);
+    --fang-gap: 0.5rem;
+    --fang-radius: 0.75rem;
+    --fang-display: Georgia, serif;
+    --bs-primary-base: var(--fang-red);
+    --bs-primary-fg: var(--fang-accent);
+    --bs-primary-fg-emphasis: var(--fang-accent);
+    --bs-primary-bg: var(--fang-red);
+    --bs-primary-bg-subtle: var(--fang-panel);
+    --bs-primary-bg-muted: var(--fang-panel);
+    --bs-primary-border: var(--fang-border);
+    --bs-primary-focus-ring: var(--fang-focus);
+    --bs-primary-contrast: #fff;
+}
 
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--fang-bg);
+    color: var(--fang-ink);
+}
+
+main { flex: 1; }
+
+h1, h2, h3, .masthead {
+    font-family: var(--fang-display);
+    font-weight: 700;
+}
+
+h1 {
+    font-size: clamp(2.25rem, 5vw, 4.25rem);
+    line-height: 1.05;
+}
+
+h2 { font-size: clamp(1.45rem, 2.5vw, 2.15rem); }
+h3 { font-size: 1.25rem; }
+
+a { color: var(--fang-accent); }
+
+:focus-visible {
+    outline: 3px solid var(--fang-focus);
+    outline-offset: 3px;
+}
+
+.skip-link {
+    position: absolute;
+    z-index: 1100;
+    top: 0.5rem;
+    left: 0.5rem;
+    transform: translateY(-200%);
+    background: var(--fang-panel);
+    padding: 0.6rem 1rem;
+}
+
+.skip-link:focus { transform: translateY(0); }
+
+.site-nav {
+    background: var(--fang-panel);
+    border-bottom: 1px solid var(--fang-border);
+    padding-block: 0.75rem;
+}
+
+.masthead { font-size: 1.3rem; }
+
+.site-nav .nav-link.active {
+    color: var(--fang-accent);
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+}
+
+.saved-badge {
+    padding: 0.3rem 0.65rem;
+    border: 1px solid var(--fang-border);
+    border-radius: 2rem;
+    color: var(--fang-accent);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.hero {
+    overflow: hidden;
+    background: var(--fang-panel);
+    border: 1px solid var(--fang-border);
+    border-radius: var(--fang-radius);
+}
+
+.hero-copy {
+    padding: clamp(1.4rem, 5vw, 4.5rem);
+    background: #3c1c29;
+    color: #fff3f3;
+}
+
+.hero-copy .eyebrow { color: #ffc2d2; }
+.hero-copy a:focus-visible { outline-color: #ffc2d2; }
+
+.eyebrow {
+    color: var(--fang-accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.hero-photo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 12rem;
+    object-fit: cover;
+    object-position: center;
+}
+
+.fang-button {
+    background: var(--fang-red);
+    border-color: var(--fang-red);
+    color: #fff;
+    text-decoration: none;
+}
+
+.fang-button:hover {
+    background: var(--fang-red-hover);
+    border-color: var(--fang-red-hover);
+    color: #fff;
+}
+
+.story-card, .panel {
+    background: var(--fang-panel);
+    border: 1px solid var(--fang-border);
+    border-radius: var(--fang-radius);
+}
+
+.story-card { overflow: hidden; }
+
+.story-card:focus-within { overflow: visible; }
+
+.story-card .card-img-top {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: var(--fang-radius) var(--fang-radius) 0 0;
+}
+
+.panel { padding: clamp(1rem, 3vw, 2rem); }
+
+.article-photo {
+    width: 100%;
+    max-height: 30rem;
+    object-fit: contain;
+    background: var(--fang-bg);
+    border-radius: var(--fang-radius);
+}
+
+#extended-story { margin-bottom: 1rem; }
+
+/* The sidebar links use custom Grid without Bootstrap layout classes. */
+.related-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--fang-gap);
+}
+
+.related-grid a {
+    padding: 0.6rem;
+    border: 1px solid var(--fang-border);
+    border-radius: 0.4rem;
+    text-align: center;
+}
+
+/* The shared footer uses custom Flexbox without Bootstrap layout classes. */
+.site-footer, .site-footer nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+}
+
+.site-footer {
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem max(1rem, 5vw);
+    border-top: 1px solid var(--fang-border);
+    background: var(--fang-panel);
+}
+
+.site-footer p { margin: 0; }
+
+@media (max-width: 991.98px) {
+    .hero-photo { height: auto; aspect-ratio: 16 / 9; }
+}
