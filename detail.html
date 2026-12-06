@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Story | The Daily Fang</title>
+    <link rel="icon" href="images/favicon.png">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/main.js"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header>
+        <nav class="navbar lg:navbar-expand site-nav" aria-label="Main navigation">
+            <div class="container">
+                <a class="navbar-brand masthead" href="index.html">THE DAILY FANG</a>
+                <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                    data-bs-target="#site-menu" aria-controls="site-menu" aria-label="Open navigation">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+                <dialog class="drawer drawer-end" id="site-menu" aria-labelledby="menu-title">
+                    <div class="drawer-header">
+                        <p class="drawer-title" id="menu-title">Menu</p>
+                        <button class="btn-close" type="button" data-bs-dismiss="drawer" aria-label="Close navigation"></button>
+                    </div>
+                    <div class="drawer-body d-flex flex-wrap align-items-center gap-5">
+                        <ul class="nav navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="detail.html" aria-current="page">Featured Article</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                        <div class="d-flex flex-wrap align-items-center gap-4">
+                            <button id="theme-button" type="button" class="btn-outline theme-secondary" aria-pressed="true">Dark mode: On</button>
+                            <span class="saved-badge" role="status">Saved: <span id="saved-count">0</span></span>
+                        </div>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+    </header>
+    <main class="container py-10" id="main-content">
+        <a href="index.html#feed">← Back to stories</a>
+        <header class="story-heading my-7">
+            <p class="eyebrow" id="story-category">Feature</p>
+            <h1 id="story-title">Heeseung’s New Chapter as EVAN</h1>
+            <p class="lead" id="story-lead">From ENHYPEN to the solo EP DEATH OF ME.</p>
+        </header>
+        <div class="row g-6">
+            <article class="col-12 md:col-8">
+                <div class="panel">
+                    <img id="story-image" class="article-photo mb-7" src="images/heeseung-feature.webp" alt="Heeseung portrait">
+                    <h2>Overview</h2>
+                    <p id="story-overview"></p>
+                    <button id="read-more" class="btn-outline theme-secondary mb-6" type="button"
+                        aria-expanded="false" aria-controls="extended-story">Read more</button>
+                    <div id="extended-story" hidden></div>
+                    <h2>Key points</h2>
+                    <ul id="story-points"></ul>
+                    <p class="mt-6"><a id="story-source" href="https://beliftlab.com/artist/discography/EVAN/21">Explore the source</a></p>
+                    <h2>FAQ</h2>
+                    <div class="accordion" id="story-faq">
+                        <details class="accordion-item" name="story-faq">
+                            <summary class="accordion-header" id="faq-question"></summary>
+                            <div class="accordion-body" id="faq-answer"></div>
+                        </details>
+                        <details class="accordion-item" name="story-faq">
+                            <summary class="accordion-header">How do I save this story?</summary>
+                            <div class="accordion-body">Return to Latest stories and select Save on the story’s card. Select Saved on the same card to remove it.</div>
+                        </details>
+                    </div>
+                </div>
+            </article>
+            <aside class="col-12 md:col-4" aria-labelledby="file-title">
+                <div class="panel">
+                    <h2 id="file-title">Story file</h2>
+                    <dl id="story-metadata"></dl>
+                    <h3>Explore more</h3>
+                    <div class="related-grid">
+                        <a href="detail.html?story=bliss">Music</a>
+                        <a href="detail.html?story=blood-saga">Tour</a>
+                        <a href="detail.html?story=vampire-lore">Lore</a>
+                        <a href="detail.html?story=evan">Solo</a>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <p>© 2026 The Daily Fang · Unofficial ENHYPEN fan magazine · CCT360 Project 2</p>
+        <nav aria-label="Footer navigation">
+            <a href="contact.html">Contact</a>
+            <a href="https://weverse.io/enhypen">ENHYPEN on Weverse</a>
+        </nav>
+    </footer>
+</body>
+</html>
